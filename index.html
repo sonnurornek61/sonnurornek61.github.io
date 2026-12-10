@@ -1,177 +1,291 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18037974562"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071d3b">
+<meta name="description" content="TIGERS44 Developer - Mobil oyunlar, eğlence uygulamaları ve telefon araçları.">
+<title>TIGERS44 | Mobile Apps & Games</title>
 
-      gtag('config', 'AW-18037974562');
-    </script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#f4f7fb;color:#17243a;
+line-height:1.6;
+}
+a{text-decoration:none}
+.container{width:90%;max-width:1100px;margin:auto}
 
-    <!-- Event snippet for Sayfa görüntüleme conversion page -->
-    <script>
-      gtag('event', 'conversion', {
-          'send_to': 'AW-18037974562/Pl0SCInDsOQcEKLMlplD',
-          'value': 1.0,
-          'currency': 'TRY'
-      });
-    </script>
+header{
+background:#071d3b;color:white;
+padding:18px 0;
+}
+.nav{
+display:flex;justify-content:space-between;
+align-items:center;gap:15px;
+}
+.brand{font-size:25px;font-weight:900;letter-spacing:2px}
+.brand span{color:#f28a25}
+.nav a{color:white;font-size:14px}
 
-    <!-- Click conversion reporting function -->
-    <script>
-    function gtag_report_conversion(url) {
-      var callback = function () {
-        if (typeof(url) != 'undefined') {
-          window.location = url;
-        }
-      };
-      gtag('event', 'conversion', {
-          'send_to': 'AW-18037974562/Pl0SCInDsOQcEKLMlplD',
-          'value': 1.0,
-          'currency': 'TRY',
-          'event_callback': callback
-      });
-      return false;
-    }
-    </script>
+.hero{
+padding:85px 0;text-align:center;
+background:linear-gradient(135deg,#071d3b,#125b96);
+color:white;
+}
+.logo{
+width:145px;height:145px;
+border-radius:50%;object-fit:cover;
+border:5px solid white;
+box-shadow:0 10px 35px #0005;
+margin-bottom:25px;
+}
+.hero h1{font-size:clamp(35px,6vw,58px);margin-bottom:15px}
+.hero h1 span{color:#f28a25}
+.hero p{
+max-width:700px;margin:0 auto 28px;
+color:#d9e6f3;font-size:17px;
+}
+.btn{
+display:inline-block;
+background:#f28a25;color:#071d3b;
+padding:14px 27px;border-radius:30px;
+font-weight:bold;transition:.2s;
+}
+.btn:hover{transform:translateY(-3px);background:white}
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Earn Money - With Ads | Get Started Now!</title>
-    <style>
-        /* GENERAL STYLES */
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+section{padding:70px 0}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:34px;color:#071d3b}
+.section-title p{color:#68768a;margin-top:10px}
 
-        body {
-            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
-            color: #333;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px;
-        }
+.features{
+display:grid;grid-template-columns:repeat(2,1fr);
+gap:22px;
+}
+.feature{
+background:white;padding:30px;
+border-radius:18px;
+box-shadow:0 8px 25px #071d3b0b;
+border:1px solid #e5ebf2;
+}
+.feature .icon{font-size:38px;margin-bottom:12px}
+.feature h3{font-size:21px;margin-bottom:10px;color:#0b315b}
+.feature p{color:#68768a}
 
-        /* APP CARD STYLE */
-        .app-card {
-            background: #ffffff;
-            border-radius: 24px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
-            max-width: 480px;
-            width: 100%;
-            padding: 40px 32px;
-            text-align: center;
-            transition: transform 0.3s ease;
-        }
+.apps{background:white}
+.app-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.app{
+padding:25px;background:#f7f9fc;
+border:1px solid #e5ebf2;
+border-radius:16px;
+transition:.25s;
+}
+.app:hover{
+transform:translateY(-5px);
+box-shadow:0 12px 25px #071d3b12;
+}
+.app-icon{font-size:34px;margin-bottom:12px}
+.app h3{color:#071d3b;font-size:19px}
+.app p{color:#68768a;font-size:14px;margin-top:8px}
 
-        .app-card:hover {
-            transform: translateY(-5px);
-        }
+.about{
+background:#071d3b;color:white;
+text-align:center;border-radius:22px;
+padding:45px 25px;
+}
+.about h2{font-size:32px;margin-bottom:15px}
+.about p{max-width:750px;margin:0 auto 25px;color:#d5e2ef}
 
-        /* LOGO STYLE */
-        .app-logo {
-            width: 120px;
-            height: 120px;
-            border-radius: 28px;
-            object-fit: cover;
-            margin-bottom: 24px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-            border: 4px solid #f0f0f0;
-        }
+footer{
+background:#041329;color:#b8c8d9;
+text-align:center;padding:28px 15px;
+font-size:13px;
+}
+footer strong{color:#f28a25}
 
-        /* HEADINGS */
-        .app-title {
-            font-size: 28px;
-            font-weight: 800;
-            color: #1a1a1a;
-            margin-bottom: 10px;
-            letter-spacing: -0.5px;
-        }
-
-        .app-subtitle {
-            font-size: 15px;
-            color: #01875f;
-            font-weight: 600;
-            margin-bottom: 24px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        /* DESCRIPTION */
-        .app-description {
-            font-size: 15px;
-            line-height: 1.7;
-            color: #555;
-            margin-bottom: 35px;
-            text-align: left;
-            background: #f9f9f9;
-            padding: 18px;
-            border-radius: 12px;
-        }
-
-        /* PLAY STORE BUTTON */
-        .playstore-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            background-color: #01875f;
-            color: #ffffff;
-            text-decoration: none;
-            padding: 16px 32px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 18px;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(1, 135, 95, 0.3);
-        }
-
-        .playstore-btn:hover {
-            background-color: #016c4c;
-            box-shadow: 0 6px 20px rgba(1, 135, 95, 0.4);
-            transform: scale(1.03);
-        }
-
-        /* PLAY ICON */
-        .play-icon {
-            width: 0;
-            height: 0;
-            border-top: 8px solid transparent;
-            border-bottom: 8px solid transparent;
-            border-left: 12px solid white;
-        }
-    </style>
+@media(max-width:600px){
+.features{grid-template-columns:1fr}
+.hero{padding:65px 0}
+.section-title h2{font-size:28px}
+.brand{font-size:21px}
+}
+</style>
 </head>
+
 <body>
 
-    <div class="app-card">
-        <!-- APP LOGO -->
-        <img src="https://via.placeholder.com/512/01875f/ffffff?text=EM" alt="Earn Money Logo" class="app-logo">
+<header>
+<div class="container nav">
+<div class="brand">TIGERS<span>44</span></div>
+<a href="https://play.google.com/store/apps/dev?id=7029073126824826418" target="_blank" rel="noopener">
+Google Play Mağazamız ↗
+</a>
+</div>
+</header>
 
-        <!-- TITLE AND SUBTITLE -->
-        <h1 class="app-title">Earn Money - With Ads</h1>
-        <p class="app-subtitle">Watch Ads & Collect Points!</p>
+<main>
 
-        <!-- DESCRIPTION TEXT -->
-        <p class="app-description">
-            Ready to turn your free time into fun? Meet <strong>Earn Money - With Ads</strong>!<br><br>
-            Stay active, view short video ads, and gather digital points. The more time you spend, the more opportunities you have to grow your collection. Simple, engaging, and rewarding!
-        </p>
+<div class="hero">
+<div class="container">
 
-        <!-- DIRECT PLAY STORE LINK WITH CONVERSION TRACKING -->
-        <a href="https://play.google.com/store/apps/details?id=com.adcoreapp.adcore" onclick="return gtag_report_conversion('https://play.google.com/store/apps/details?id=com.adcoreapp.adcore');" rel="noopener noreferrer" class="playstore-btn">
-             <div class="play-icon"></div>
-             Download Free on Google Play
-        </a>
-    </div>
+<!-- Logo dosyanı logo.png adıyla index.html yanına koy -->
+<img src="logo.png" class="logo" alt="TIGERS44 Logo">
+
+<h1>Welcome to <span>TIGERS44</span></h1>
+
+<p>
+Oyun, eğlence ve günlük telefon ihtiyaçlarına yönelik
+yenilikçi mobil uygulamalar geliştiriyoruz.
+Teknolojiyi yaratıcılıkla buluşturuyoruz.
+</p>
+
+<a class="btn"
+href="https://play.google.com/store/apps/dev?id=7029073126824826418"
+target="_blank" rel="noopener">
+Tüm Uygulamalarımızı Keşfet →
+</a>
+
+</div>
+</div>
+
+<section>
+<div class="container">
+
+<div class="section-title">
+<h2>Ne Geliştiriyoruz?</h2>
+<p>TIGERS44 dünyasında teknoloji ve eğlence bir arada.</p>
+</div>
+
+<div class="features">
+
+<div class="feature">
+<div class="icon">🎮</div>
+<h3>Oyun & Eğlence</h3>
+<p>
+Bilgi yarışmaları, eğlenceli oyunlar,
+arkadaşlarla oynanabilen uygulamalar
+ve özgün mobil deneyimler.
+</p>
+</div>
+
+<div class="feature">
+<div class="icon">📱</div>
+<h3>Mobil Araçlar</h3>
+<p>
+İnternet hız testi, dosya dönüştürme,
+fotoğraf ve video sıkıştırma gibi
+günlük hayatı kolaylaştıran araçlar.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="apps">
+<div class="container">
+
+<div class="section-title">
+<h2>Uygulama Portföyümüz</h2>
+<p>Farklı ihtiyaçlara yönelik geliştirdiğimiz mobil projeler.</p>
+</div>
+
+<div class="app-grid">
+
+<div class="app">
+<div class="app-icon">⭐</div>
+<h3>Earn Money</h3>
+<p>Reklam izleme ve dijital puan toplama deneyimi.</p>
+</div>
+
+<div class="app">
+<div class="app-icon">🕵️</div>
+<h3>Dedektif</h3>
+<p>Gizem ve dedektiflik temalı mobil oyun.</p>
+</div>
+
+<div class="app">
+<div class="app-icon">🏆</div>
+<h3>Mahalle Milyoneri</h3>
+<p>Mahalle kültürü ve genel kültür temalı bilgi yarışması.</p>
+</div>
+
+<div class="app">
+<div class="app-icon">📶</div>
+<h3>Syndro</h3>
+<p>İnternet bağlantısı ve telefon performans araçları.</p>
+</div>
+
+<div class="app">
+<div class="app-icon">🔄</div>
+<h3>Dönüştürücü</h3>
+<p>Farklı dosya formatları için pratik dönüştürme araçları.</p>
+</div>
+
+<div class="app">
+<div class="app-icon">🗜️</div>
+<h3>FileSize</h3>
+<p>Fotoğraf ve video sıkıştırma uygulaması.</p>
+</div>
+
+<div class="app">
+<div class="app-icon">🪐</div>
+<h3>Matematik Galaksisi</h3>
+<p>Eğlenceli ve öğretici matematik oyunları.</p>
+</div>
+
+</div>
+
+<div style="text-align:center;margin-top:40px">
+<a class="btn"
+href="https://play.google.com/store/apps/dev?id=7029073126824826418"
+target="_blank" rel="noopener">
+Google Play'de Bizi Keşfet
+</a>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="about">
+<h2>TIGERS44 Developer</h2>
+<p>
+Amacımız kullanıcıların hayatına değer katan,
+eğlendiren ve günlük ihtiyaçlarını kolaylaştıran
+kaliteli mobil uygulamalar geliştirmek.
+Her yeni fikir, yeni bir deneyim demektir.
+</p>
+
+<a class="btn"
+href="https://play.google.com/store/apps/dev?id=7029073126824826418"
+target="_blank" rel="noopener">
+Geliştirici Mağazamızı Ziyaret Et →
+</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p><strong>TIGERS44</strong> Developer</p>
+<p>Mobile Applications • Games • Technology</p>
+<p>© <span id="year"></span> TIGERS44. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
 
 </body>
 </html>
